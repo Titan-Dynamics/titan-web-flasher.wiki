@@ -14,7 +14,7 @@ The Titan Web Flasher is a customized, production-ready fork of the ExpressLRS w
 - Clickable logo that returns to the landing page.
 - A "Done" button at the end of the wizard for quick return to the landing page.
 
-<img width="1214" height="803" src="https://github.com/user-attachments/assets/b39e340e-4e6c-4b6a-a54b-81e7a1527756" />
+<img alt="Screenshot_12" src="https://github.com/user-attachments/assets/b39e340e-4e6c-4b6a-a54b-81e7a1527756" style="max-width: 100%; height: auto;" />
 
 ## Firmware Sources
 
@@ -42,7 +42,7 @@ You can flash:
 1. Open a browser and navigate to https://titan-dynamics.github.io/titan-web-flasher/
 2. The landing page shows two columns: Main Firmware and Backpack Firmware.
 
-<img src="https://github.com/user-attachments/assets/44912252-9e99-44d5-be84-ef3c950f5e4b" />
+<img alt="Landing page" src="https://github.com/user-attachments/assets/44912252-9e99-44d5-be84-ef3c950f5e4b" style="max-width: 100%; height: auto;" />
 
 ## Step 2: Choose Firmware Family
 
@@ -73,7 +73,7 @@ In the Hardware step:
 3. Select Radio Frequency. E.g. `Dual 2.4GHz/900MHz Transmitter` for a RM Nomad TX.
 4. Select the exact Hardware Target. E.g. `RadioMaster Nomad 2.4/900 TX` for a RM Nomad TX.
 
-<img src="https://github.com/user-attachments/assets/f0f897f2-6789-451d-b99c-00dfe610dfd4" />
+<img alt="Hardware selection" src="https://github.com/user-attachments/assets/f0f897f2-6789-451d-b99c-00dfe610dfd4" style="max-width: 100%; height: auto;" />
 
 Click Next to continue.
 
@@ -86,7 +86,7 @@ In the Options step:
 3. (OPTIONAL) Enter Home WiFi SSID and password. Leave black if you plan to make use of the custom SSID access poin configuration in TitanLRS-Backpack.
 4. Choose a Flashing Method from the dropdown. If you are flashing via USB connection (or FTDI for receivers), select `Serial UART` and connect the USB between the computer and the hardware (TX or FTDI).
 
-<img src="https://github.com/user-attachments/assets/10349969-d006-49ec-bf43-945ce3fc2c30" />
+<img alt="Screenshot_15" src="https://github.com/user-attachments/assets/10349969-d006-49ec-bf43-945ce3fc2c30" style="max-width: 100%; height: auto;" />
 
 Click Next to continue.
 
@@ -106,7 +106,7 @@ Proceed to the Flashing step. The exact workflow depends on the flashing method 
 4. Click Flash when the button becomes enabled.
 5. Wait for the progress ring to reach 100% and the Done step to appear.
 
-<img src="https://github.com/user-attachments/assets/2a59d124-a049-44a6-9b3e-1a46b245196d" />
+<img alt="Flashing progress" src="https://github.com/user-attachments/assets/2a59d124-a049-44a6-9b3e-1a46b245196d" style="max-width: 100%; height: auto;" />
 
 Click Done once flashing is complete to return to the main landing page.
 
@@ -120,7 +120,7 @@ Click Done once flashing is complete to return to the main landing page.
    - `firmware.bin` for standard ESP32 targets.
    - `firmware.bin.gz` for ESP8285 targets (do not unzip the file).
 
-<img src="https://github.com/user-attachments/assets/deba8c32-6217-4c02-b332-3d351e245f5a" />
+<img alt="Download step" src="https://github.com/user-attachments/assets/deba8c32-6217-4c02-b332-3d351e245f5a" style="max-width: 100%; height: auto;" />
 
 Click Done to return to the main landing page.
 
@@ -145,4 +145,3 @@ Use the same Binding Phrase for both so the system binds correctly.
 - The TitanLRS `4.0.0-TD` release has been updated with the stable changes from the upstream ELRS `4.0.0` release. This can safely be used on all hardware (transmitters and receivers). To confirm if your hardware is running the TitanLRS fork, look for `4.0.0-TD` anywhere where the version string is shown (Web LUA, handset LUA, Web UI).
 - For ESP8285 targets, always use the `firmware.bin.gz` file exactly as generated, do not extract.
 - The Titan Web Flasher uses release builds from the Titan Dynamics repositories, so no local cloning or the ExpressLRS Configurator LOCAL tab is needed.
-
