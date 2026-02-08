@@ -14,8 +14,7 @@ The Titan Web Flasher is a customized, production-ready fork of the ExpressLRS w
 - Clickable logo that returns to the landing page.
 - A "Done" button at the end of the wizard for quick return to the landing page.
 
-<img width="1214" height="803" alt="Screenshot_12" src="https://github.com/user-attachments/assets/b39e340e-4e6c-4b6a-a54b-81e7a1527756" />
-
+<img width="1214" height="803" src="https://github.com/user-attachments/assets/b39e340e-4e6c-4b6a-a54b-81e7a1527756" />
 
 ## Firmware Sources
 
@@ -87,7 +86,7 @@ In the Options step:
 3. (OPTIONAL) Enter Home WiFi SSID and password. Leave black if you plan to make use of the custom SSID access poin configuration in TitanLRS-Backpack.
 4. Choose a Flashing Method from the dropdown. If you are flashing via USB connection (or FTDI for receivers), select `Serial UART` and connect the USB between the computer and the hardware (TX or FTDI).
 
-<img width="1083" height="1020" alt="Screenshot_15" src="https://github.com/user-attachments/assets/10349969-d006-49ec-bf43-945ce3fc2c30" />
+<img src="https://github.com/user-attachments/assets/10349969-d006-49ec-bf43-945ce3fc2c30" />
 
 Click Next to continue.
 
